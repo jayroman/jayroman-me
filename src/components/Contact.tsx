@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { site, telHref } from "@/lib/site";
+import { site } from "@/lib/site";
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
@@ -58,13 +58,9 @@ export default function Contact() {
         <div className="lg:col-span-5">
           <h2 className="display text-3xl sm:text-4xl">How can I help?</h2>
           <p className="text-paper/85 text-lg leading-relaxed mt-6">
-            Calling or texting is fastest. Or send a message and I&apos;ll get back to you within one
-            business day.
+            Send a message or email me, and I&apos;ll get back to you within one business day.
           </p>
-          <a href={telHref(site.phone)} className="display block text-3xl sm:text-4xl hover:text-paper/75 mt-8">
-            {site.phone}
-          </a>
-          <a href={`mailto:${site.email}`} className="block text-lg underline underline-offset-4 hover:text-paper/75 mt-4">
+          <a href={`mailto:${site.email}`} className="block text-lg underline underline-offset-4 hover:text-paper/75 mt-8">
             {site.email}
           </a>
         </div>
@@ -143,7 +139,7 @@ export default function Contact() {
 
               {error && (
                 <p className="text-red-700 text-sm font-semibold">
-                  That message didn&apos;t send. Call or text {site.phone}, or email {site.email}.
+                  That message didn&apos;t send. Please email {site.email} instead.
                 </p>
               )}
 

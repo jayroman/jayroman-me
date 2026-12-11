@@ -1,4 +1,4 @@
-import { site, telHref, rates } from "@/lib/site";
+import { rates } from "@/lib/site";
 
 export default function WaysToWork() {
   return (
@@ -14,7 +14,7 @@ export default function WaysToWork() {
           <div className="border-r-2 border-b-2 border-navy p-6 sm:p-7 flex flex-col">
             <h3 className="display-sm text-xl sm:text-2xl text-navy">Quick fixes</h3>
             <p className="text-slate leading-relaxed mt-3">
-              Something&apos;s broken or needs setting up. Call or text, and I&apos;ll come fix it.
+              Something&apos;s broken or needs setting up. Get in touch, and I&apos;ll come fix it.
             </p>
             <dl className="mt-5 border-t-2 border-navy">
               {rates.map((r) => (
@@ -24,8 +24,8 @@ export default function WaysToWork() {
                 </div>
               ))}
             </dl>
-            <a href={telHref(site.phone)} className="mt-auto pt-6 font-bold text-navy underline underline-offset-4">
-              Call or text {site.phone}
+            <a href="#contact" className="mt-auto pt-6 font-bold text-navy underline underline-offset-4">
+              Get in touch
             </a>
           </div>
 

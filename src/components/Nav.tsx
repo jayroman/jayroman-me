@@ -1,4 +1,3 @@
-import { site, telHref } from "@/lib/site";
 import { JRMark } from "@/components/Logo";
 
 const links = [
@@ -21,8 +20,8 @@ export default function Nav() {
               {l.label}
             </a>
           ))}
-          <a href={telHref(site.phone)} className="bg-paper hover:bg-tint text-navy font-bold text-sm px-4 py-2">
-            {site.phone}
+          <a href="#contact" className="bg-paper hover:bg-tint text-navy font-bold text-sm px-4 py-2">
+            Get in touch
           </a>
         </div>
       </div>

@@ -2,7 +2,6 @@
 export const site = {
   name: "Jay Roman",
   tagline: "Tech help for Plateau homes and local businesses",
-  phone: "(828) 482-7550",
   email: "jay@jayroman.me",
   // Formspree form ID (the part after /f/). If empty, the form opens an email instead.
   formspreeId: "",
@@ -17,5 +16,3 @@ export const rates = [
 ];
 
 export const areaText = `${site.area.join(", ")}, and surrounding areas`;
-
-export const telHref = (p: string) => `tel:${p.replace(/[^\d+]/g, "")}`;
